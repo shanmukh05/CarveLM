@@ -1,0 +1,41 @@
+# Local credentials and developer tools
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.DS_Store
+
+# Packaging and model exports
+/build/
+/dist/
+*.egg-info/
+*.safetensors
+carvelm.restore
+carvelm.json
+/observatory-model/
+/example-model/
+/guide-model/
+/packed-model/
+/updated-model/
+/empty-model/
+/original-model/
+/restored-model/
+/python-original/
+/python-packed-model/
+/lfm3-books/
+/recovered-*/
+/extracted-guides/
+/python-guides/
+/heldout.txt
+
+# Local research and links into its working directory
+/approaches/
+/shared/
+/carvelm.py
+/source-history.zip
+/output/books
+/output/figures/direct_prompt
+/output/figures/weight_archive
